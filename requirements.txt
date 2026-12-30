@@ -1,0 +1,4 @@
+# Python dependencies for Ubuntu System Auto-Updater
+# Install with: pip3 install -r requirements.txt
+
+python-dotenv>=1.0.1
